@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droid Tycoon rebirth chart</title>
+<meta name="description" content="Every rebirth in Star Wars Droid Tycoon: credits, three droids, what to keep or sell, and the Super Rebirth payout, for all six paths.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html"><img src="img/icon.png" width="64" height="64" alt=""><span>Tycoon<b>Studio</b></span></a><nav aria-label="Pages"><a href="index.html">Home</a><a href="app.html">App guide</a><a href="guide.html">Game guide</a><a href="rebirths.html" aria-current=page>Rebirth chart</a><a href="droids.html">Droid stats</a></nav></header>
+<main>
+<section class="band head"><h1>Rebirth chart</h1><p class="lead">Pick your path and rank to see what you need now and which droids to keep.</p>
+<div class="pick"><div id="paths" role="group" aria-label="Path"></div>
+<div class="rank"><label for="rank">Rank</label> <button type="button" id="less" aria-label="Previous rank">&minus;</button><input id="rank" type="number" min="1" max="50" value="1" inputmode="numeric"><button type="button" id="more" aria-label="Next rank">+</button></div></div>
+<div id="meter" class="meter" aria-hidden="true"></div></section>
+<section class="band" id="now"></section>
+<section class="band tone"><h2>Coming up</h2><div id="next"></div></section>
+<section class="band"><h2>Find a droid</h2><label for="find">Which ranks on this path want it?</label><input id="find" type="search" placeholder="For example BB9" autocomplete="off"><div id="found"></div></section>
+</main>
+<footer class="band"><p><strong>TycoonStudio</strong> is an unofficial fan project. It isn't made, approved or supported by Epic Games, Lucasfilm or Disney. Fortnite, Star Wars and their characters belong to their owners.</p>
+<p><a href="index.html#download">Download</a> <a href="app.html">App guide</a> <a href="guide.html">Game guide</a> <a href="guide.html#sources">Sources</a></p></footer>
+<script src="download/release.js"></script>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
