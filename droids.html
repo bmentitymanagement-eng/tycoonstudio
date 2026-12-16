@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droid Tycoon droid stats</title>
+<meta name="description" content="Production, craft time, blueprint cost and sell value for every droid and variant in Star Wars Droid Tycoon, with an upgrade chip calculator.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html"><img src="img/icon.png" width="64" height="64" alt=""><span>Tycoon<b>Studio</b></span></a><nav aria-label="Pages"><a href="index.html">Home</a><a href="app.html">App guide</a><a href="guide.html">Game guide</a><a href="rebirths.html">Rebirth chart</a><a href="droids.html" aria-current=page>Droid stats</a></nav></header>
+<main>
+<section class="band head"><h1>Droid stats</h1><p class="lead">Base numbers for every variant, before your own boosts.</p>
+<div class="filters"><label>Find a droid<input id="q" type="search" placeholder="Name, role or part" autocomplete="off"></label><label>Rarity<select id="rar"><option value="">All</option></select></label><label>Compare as<select id="var"></select></label></div></section>
+<section class="band split"><div class="list" id="list"></div><div id="one"></div></section>
+<section class="band tone" id="upgrade"><h2>Upgrade calculator</h2>
+<div class="filters"><label>Rarity<select id="u-r"></select></label><label>From<select id="u-a"></select></label><label>To<select id="u-b"></select></label><label>How many<input id="u-n" type="number" min="1" max="99" value="1"></label></div><div id="u-out" aria-live="polite"></div></section>
+</main>
+<footer class="band"><p><strong>TycoonStudio</strong> is an unofficial fan project. It isn't made, approved or supported by Epic Games, Lucasfilm or Disney. Fortnite, Star Wars and their characters belong to their owners.</p>
+<p><a href="index.html#download">Download</a> <a href="app.html">App guide</a> <a href="guide.html">Game guide</a> <a href="guide.html#sources">Sources</a></p></footer>
+<script src="download/release.js"></script>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
