@@ -1,6 +1,7 @@
 /* Everything interactive on the site. GAME comes from data.js, RELEASE from download/release.js. */
 {
 const $ = s => document.querySelector(s), G = window.GAME, R = window.RELEASE;
+if (window.BOT && $('[data-bot-hash]')) $('[data-bot-hash]').textContent = window.BOT.sha256;
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 
 if (R) {
@@ -62,6 +63,8 @@ if ($('#variants-chart')) {
   $('#recipes').innerHTML = table(['Droid', 'Parts', 'Rarity'], G.droids.filter(d => d.f).map(d => [esc(d.n), esc(d.f), d.r]), 'text');
   const slot = {companion: 'As companion', work: 'At work', astromech: 'Astromech at work', fusion: 'In a fusion'};
   const short = x => x ? (x.match(/^\+?\d+%?/) || ['Yes'])[0] : '–';
+  $('#nova-table').innerHTML = table(['Upgrade', 'First level', 'At the top', 'Price'],
+    G.nova.map(n => [`${esc(n[0])}<small>${esc(n[1])}</small>`, esc(n[2]), esc(n[3]), esc(n[4])]));
   $('#traits-table').innerHTML = table(['Trait', 'Default', 'Gold', 'Diamond', 'Rainbow', 'Works'],
     G.traits.map(t => [`${esc(t[0])}<small>${esc(t[3])}</small>`, ...t[1].map(short), slot[t[2]]]));
   $('#iconic-table').innerHTML = table(['Droid', 'Trait', 'Effect'], G.iconic.map(r => r.map(esc)), 'text');
