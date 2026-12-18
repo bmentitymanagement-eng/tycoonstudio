@@ -1,1 +1,1 @@
-window.RELEASE = {"date":"2026-12-16","sha256":"0e41b6ff3fe704ee7ef41afc570ff8bd8c75763db40e48d1dc050fe69b9e8643","version":"1.0.1","size":31432857};
+window.RELEASE = {"date":"2026-12-18","sha256":"9405e53138b31f407618db211c6d1953e7ad38aaf955691486595684bc44b33e","version":"1.7.0","size":26188007};
